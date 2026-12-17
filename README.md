@@ -1,3 +1,10 @@
+> [!WARNING]
+> DO NOT EDIT!!!
+> We have chosen to do all the edits in the [fullstack lab](https://github.com/UMM-CSci-3601/fullstack-lab).
+> Edit there and then use `git subrepo push <name>` (from there) and `git subrepo pull <name>` (from here) to
+> migrate changes, where `name` is either `client`, `database`, or `server` depending on which part you
+> are updating.
+
 # CSci 3601 - Backend Lab
 
 In general, we expect you to create a new branch for each task you are completing for the lab. Remember to *commit your changes after each task*, [giving appropriate credit to all co-authors](https://docs.github.com/en/github/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors#creating-co-authored-commits-on-github) involved with the work and describing what was done. Frequently stage changes that belong together, commit the changes (with a [meaningful commit message](https://cbea.ms/git-commit/) that includes co-authorship as described earlier), and push your changes to GitHub.
