@@ -1,0 +1,12 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  gradle-build:
+    uses: UMM-CSci-3601/3601-workflows/.github/workflows/server-build.yml@main
